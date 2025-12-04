@@ -46,6 +46,10 @@ app.use("/api/status", (req, res)=> res.send("Server is live"));
 app.use("/api/auth", userRouter);
 app.use("/api/messages", messageRouter)
 
+app.get('/', (req, res) => {
+  res.send('SwiftChat API is running');
+});
+
 
 // Connect to MongoDB
 await connectDB();
